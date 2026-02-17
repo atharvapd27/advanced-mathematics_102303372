@@ -20,7 +20,7 @@ The study utilizes **NO₂ (Nitrogen Dioxide)** concentration values from the In
 To apply a roll-number-based nonlinear transformation to NO₂ measurements and estimate the parameters $(\lambda, \mu, c)$ of the probability density function:
 
 $$
-\hat{p}(z) = c \, e^{-\lambda (z-\mu)^2}
+\hat{p}(z) = c \* e^{-\lambda (z-\mu)^2}
 $$
 
 ---
