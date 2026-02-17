@@ -95,7 +95,7 @@ Following the nonlinear transformation, the distribution becomes smoother. The f
 ## Final Density Function  
 
 $$
-\hat{p}(z) = 0.02156013751783476 \, e^{-0.0014603364518799452 (z - 25.81050683398822)^2}
+\hat{p}(z) = 0.021557536662488812 \, e^{-0.0014599841447783934 (z - 25.813602298039363)^2}
 $$
 
 ---
